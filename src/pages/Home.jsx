@@ -36,7 +36,7 @@ const steps = [
 ];
 
 const stats = [
-  { value: 3,   suffix: "",  label: "Clients Served" },
+  { value: 5,   suffix: "",  label: "Projects Built" },
   { value: 100, suffix: "%", label: "Satisfaction" },
   { value: 2,   suffix: "+", label: "Years Building" },
   { value: 5,   suffix: "★", label: "Avg Rating" },
@@ -179,10 +179,17 @@ export default function Home({ openModal }) {
         <div style={inner}>
           <Reveal>
             <span style={tag}>// My Work</span>
-            <h2 style={{ ...h2base, fontSize: "clamp(42px,6vw,90px)" }}>
-              PROJECTS<br /><span style={{ color: T.cyan }}>I'VE</span><br />BUILT.
-            </h2>
-            <div style={divider()} />
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 24, flexWrap: "wrap", marginBottom: 42 }}>
+              <div>
+                <h2 style={{ ...h2base, fontSize: "clamp(42px,6vw,90px)", marginBottom: 16 }}>
+                  PROJECTS<br /><span style={{ color: T.cyan }}>I'VE</span><br />BUILT.
+                </h2>
+                <div style={{ ...divider(), marginBottom: 0 }} />
+              </div>
+              <p style={{ fontFamily: B, fontSize: 15, color: "#777", maxWidth: 420, lineHeight: 1.8 }}>
+                Live production systems and ongoing builds across hospitality, e-commerce, digital subscriptions, and events — each custom-engineered with its own admin workflows.
+              </p>
+            </div>
           </Reveal>
           <WorkGrid openModal={openModal} preview />
         </div>
@@ -226,7 +233,7 @@ export default function Home({ openModal }) {
                 I'm a self-taught full-stack developer who builds websites, mobile apps, and web apps — and handles digital presence for small businesses. Started Syntrix IT to give restaurants, resorts, and startups quality tech without the typical agency overhead.
               </p>
               <p style={{ fontFamily: B, fontSize: 16, color: "#888", lineHeight: 1.9, marginBottom: 18 }}>
-                I've worked with Link My Ride, Connecting Dots, and Sonar Tori Resort — delivering full-stack websites and complete Facebook presence management. Every project built with care.
+                I've worked with Hotel Sukhtara, Link My Ride, Hamid Foods, Connecting Dots, and agency event platforms — delivering full-stack booking engines, e-commerce command centers, and digital storefronts built with care.
               </p>
               <p style={{ fontFamily: B, fontSize: 15, color: "#555", lineHeight: 1.8, fontStyle: "italic" }}>
                 Building my portfolio one project at a time — and taking each one seriously.
@@ -235,8 +242,8 @@ export default function Home({ openModal }) {
             <Reveal delay={0.15}>
               <div style={{ position: "relative", height: 400 }}>
                 <div style={{ position: "absolute", top: 0, right: 0, width: "62%", height: "50%", background: "#0d0d0d", border: "1px solid #1a1a1a", display: "flex", alignItems: "center", justifyContent: "center", flexDirection: "column", gap: 6 }}>
-                  <div style={{ fontFamily: D, fontSize: 56, fontWeight: 900, color: T.cyan, lineHeight: 1 }}>3</div>
-                  <div style={{ fontFamily: M, fontSize: 9, color: "#555", letterSpacing: 3, textTransform: "uppercase" }}>Clients Served</div>
+                  <div style={{ fontFamily: D, fontSize: 56, fontWeight: 900, color: T.cyan, lineHeight: 1 }}>5</div>
+                  <div style={{ fontFamily: M, fontSize: 9, color: "#555", letterSpacing: 3, textTransform: "uppercase" }}>Projects Built</div>
                 </div>
                 <div style={{ position: "absolute", bottom: 0, left: 0, width: "54%", height: "43%", background: T.yellow, display: "flex", alignItems: "center", justifyContent: "center", flexDirection: "column", gap: 6 }}>
                   <div style={{ fontFamily: D, fontSize: 44, fontWeight: 900, color: "#000", lineHeight: 1 }}>100%</div>

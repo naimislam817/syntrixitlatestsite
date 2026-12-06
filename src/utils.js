@@ -70,17 +70,22 @@ export const GLOBAL_CSS = `
   textarea, input { font-family: 'Barlow', sans-serif; }
   .pain-card:hover   { transform: translateY(-4px); border-color: #ff6b6b !important; }
   .sol-card:hover    { background: #111 !important; border-left-color: #f5e642 !important; }
-  .project-card:hover { transform: translateY(-5px) !important; }
-  .project-card:hover .card-img { transform: scale(1.04); filter: brightness(1) !important; }
+  .project-card:hover { transform: translateY(-5px) !important; box-shadow: 0 20px 44px rgba(0,0,0,0.6) !important; border-color: #2e2e38 !important; }
+  .project-card:hover .card-img { transform: scale(1.03); filter: brightness(1) !important; }
   .project-card:hover .card-overlay { opacity: 1 !important; }
+  @media(max-width:960px) {
+    .work-three-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  }
   @media(max-width:900px) {
     .desktop-nav { display: none !important; }
+    .mobile-toggle { display: block !important; }
   }
   @media(max-width:768px) {
     .two-col   { grid-template-columns: 1fr !important; gap: 40px !important; }
     .stat-grid { grid-template-columns: 1fr 1fr !important; }
     .pain-grid { grid-template-columns: 1fr 1fr !important; }
     .cs-grid   { grid-template-columns: 1fr !important; }
+    .work-featured-grid, .work-three-grid { grid-template-columns: 1fr !important; }
   }
   @media(max-width:540px) {
     .pain-grid { grid-template-columns: 1fr !important; }
